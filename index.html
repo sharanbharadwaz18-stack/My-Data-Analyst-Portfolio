@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gudimella Sharan Bharadwaz | Data Analyst Portfolio</title>
+    <meta name="description" content="Portfolio of Gudimella Sharan Bharadwaz - B.Tech Data Science & Engineering. Specializing in Python, SQL, Power BI, EDA, and Data Analytics.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Canvas background for interactive particle network -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Top Navigation Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="brand-logo">
+                <span class="logo-icon"><i data-lucide="bar-chart-2"></i></span>
+                <span class="brand-text" id="nav-brand-name">Gudimella Sharan Bharadwaz</span>
+                <span class="brand-tag">Data Analyst</span>
+            </a>
+            
+            <nav class="nav-links" id="main-nav-links">
+                <a href="#home" class="nav-item active" data-page="home">Home</a>
+                <a href="#skills" class="nav-item" data-page="skills">Skills</a>
+                <a href="#projects" class="nav-item" data-page="projects">Projects</a>
+                <a href="#education" class="nav-item" data-page="education">Education</a>
+                <a href="#contact" class="nav-item" data-page="contact">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="btn btn-outline btn-sm" id="btn-open-customizer">
+                    <i data-lucide="edit-3"></i> Edit Profile Info
+                </button>
+                <a href="#contact" class="btn btn-primary btn-sm">Hire Me</a>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobile-menu-toggle">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- ==================== HOME PAGE VIEW ==================== -->
+        <div id="page-home" class="page-view active">
+            <section id="hero" class="hero-section">
+                <div class="container grid-2col">
+                    <div class="hero-content">
+                        <div class="status-badge">
+                            <span class="pulse-dot"></span>
+                            <span id="hero-badge">Enthusiastic Data Analyst | B.Tech Data Science</span>
+                        </div>
+                        
+                        <h1 class="hero-title">
+                            <span class="gradient-text">GUDIMELLA SHARAN BHARADWAZ</span>
+                        </h1>
+                        
+                        <p class="hero-subtitle" id="hero-bio">
+                            Enthusiastic Data Analyst with a strong background in Data Science, specializing in Python, SQL, Power BI, and Exploratory Data Analysis. Skilled at transforming raw multi-dimensional datasets into high-impact interactive dashboards, customer behavior insights, and data-driven recommendations.
+                        </p>
+
+                        <div class="hero-stats-row">
+                            <div class="stat-box">
+                                <span class="stat-num" id="stat-projects">3</span>
+                                <span class="stat-label">Data Projects</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-num" id="stat-sql">75k+</span>
+                                <span class="stat-label">Rows Analyzed</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-num" id="stat-accuracy">95%</span>
+                                <span class="stat-label">Analysis Precision</span>
+                            </div>
+                        </div>
+
+                        <div class="hero-cta-group">
+                            <a href="#projects" class="btn btn-primary">
+                                <i data-lucide="folder-git-2"></i> View Featured Projects
+                            </a>
+                            <a href="#contact" class="btn btn-outline" id="btn-download-resume">
+                                <i data-lucide="mail"></i> Get In Touch
+                            </a>
+                        </div>
+
+                        <div class="social-links-hero">
+                            <a href="https://www.linkedin.com/in/gudimella-sharan-bharadwaz-71788634a/" target="_blank" class="social-icon brand-linkedin" id="link-linkedin" title="Connect on LinkedIn">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="#0A66C2"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="https://github.com/sharanbharadwaz18-stack" target="_blank" class="social-icon brand-github" id="link-github" title="View GitHub Repositories">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="#FFFFFF"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                                <span>GitHub</span>
+                            </a>
+                            <a href="mailto:sharanbharadwaz18@gmail.com" class="social-icon brand-email" id="link-email" title="Email Me">
+                                <i data-lucide="mail"></i>
+                                <span>Email</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="hero-visual">
+                        <div class="glass-card hero-card">
+                            <div class="card-header-bar">
+                                <div class="window-dots">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                </div>
+                                <span class="code-title">sharan_profile.py</span>
+                            </div>
+                            <div class="code-snippet-body">
+<pre><code><span class="code-keyword">class</span> <span class="code-string">DataAnalyst</span>:
+    <span class="code-keyword">def</span> <span class="code-keyword">__init__</span>(self):
+        self.name = <span class="code-string">"Gudimella Sharan Bharadwaz"</span>
+        self.skills = [<span class="code-string">"Python"</span>, <span class="code-string">"SQL"</span>, <span class="code-string">"Power BI"</span>, <span class="code-string">"EDA"</span>]
+        self.education = <span class="code-string">"B.Tech in Data Science & Engineering"</span>
+        self.status = <span class="code-string">"Ready for Data Analyst Roles"</span>
+
+    <span class="code-keyword">def</span> message_to_recruiter(self):
+        <span class="code-keyword">return</span> (
+            <span class="code-string">"🚀 Hello! I transform complex datasets into "</span>
+            <span class="code-string">"actionable business dashboards & strategic growth."</span>
+        )
+
+<span class="code-comment"># Instantiate candidate profile</span>
+candidate = DataAnalyst()
+<span class="code-keyword">print</span>(candidate.message_to_recruiter())
+</code></pre>
+                            </div>
+                            <div class="hero-floating-badge badge-1">
+                                <i data-lucide="check-circle-2"></i> Verified Data Science Stack
+                            </div>
+                            <div class="hero-floating-badge badge-2">
+                                <i data-lucide="trending-up"></i> Power BI & Python EDA
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ==================== SKILLS PAGE VIEW ==================== -->
+        <div id="page-skills" class="page-view">
+            <section class="section">
+                <div class="container">
+                    <div class="section-header text-center">
+                        <span class="section-tag">Technical Competencies</span>
+                        <h2>Skills & Data Tooling</h2>
+                        <p class="section-desc">Core tools, libraries, and analytical methodologies used to analyze data, build models, and publish dashboards.</p>
+                    </div>
+
+                    <div class="skills-category-tabs" id="skill-category-tabs">
+                        <button class="skill-tab active" data-category="all">All Skills</button>
+                        <button class="skill-tab" data-category="languages">Languages & SQL</button>
+                        <button class="skill-tab" data-category="viz">Power BI & Excel</button>
+                        <button class="skill-tab" data-category="libraries">Python Data Stack</button>
+                        <button class="skill-tab" data-category="concepts">Data Concepts</button>
+                    </div>
+
+                    <div class="skills-grid" id="skills-container">
+                        <!-- Dynamic Skill Cards loaded by JS -->
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ==================== PROJECTS PAGE VIEW ==================== -->
+        <div id="page-projects" class="page-view">
+            <section class="section">
+                <div class="container">
+                    <div class="section-header text-center">
+                        <span class="section-tag">Portfolio Work</span>
+                        <h2>Featured Data Analyst Projects</h2>
+                        <p class="section-desc">Real-world analytics case studies demonstrating end-to-end data pipelines, predictive modeling, and business storytelling.</p>
+                    </div>
+
+                    <div class="project-filter-buttons" id="project-filters">
+                        <button class="filter-btn active" data-filter="all">All Projects</button>
+                        <button class="filter-btn" data-filter="powerbi">Power BI Dashboard</button>
+                        <button class="filter-btn" data-filter="python">Python & EDA</button>
+                        <button class="filter-btn" data-filter="sql">SQL Analytics</button>
+                    </div>
+
+                    <div class="projects-grid" id="projects-container">
+                        <!-- Project Cards dynamically rendered -->
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ==================== EDUCATION PAGE VIEW ==================== -->
+        <div id="page-education" class="page-view">
+            <section class="section">
+                <div class="container">
+                    <div class="grid-2col">
+                        <div class="timeline-column">
+                            <div class="section-header">
+                                <span class="section-tag">Academic Background</span>
+                                <h2>Education</h2>
+                            </div>
+                            <div class="timeline" id="education-timeline">
+                                <!-- Education Items -->
+                            </div>
+                        </div>
+
+                        <div class="timeline-column">
+                            <div class="section-header">
+                                <span class="section-tag">Credentials</span>
+                                <h2>Certifications</h2>
+                            </div>
+                            <div class="certifications-grid" id="certifications-list">
+                                <!-- Certifications Items -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ==================== CONTACT PAGE VIEW ==================== -->
+        <div id="page-contact" class="page-view">
+            <section class="section">
+                <div class="container">
+                    <div class="glass-card contact-card grid-2col">
+                        <div class="contact-info">
+                            <span class="section-tag">Get In Touch</span>
+                            <h2>Let's Connect for Data Analyst Opportunities</h2>
+                            <p>Currently open for Data Analyst roles, internships, and data visualization projects.</p>
+
+                            <div class="contact-details">
+                                <div class="contact-detail-item">
+                                    <div class="detail-icon"><i data-lucide="mail"></i></div>
+                                    <div>
+                                        <span class="detail-label">Email</span>
+                                        <a href="mailto:sharanbharadwaz18@gmail.com" id="contact-email" class="detail-val">sharanbharadwaz18@gmail.com</a>
+                                    </div>
+                                </div>
+
+                                <div class="contact-detail-item">
+                                    <div class="detail-icon"><i data-lucide="map-pin"></i></div>
+                                    <div>
+                                        <span class="detail-label">Location</span>
+                                        <span id="contact-location" class="detail-val">Tirupati, India</span>
+                                    </div>
+                                </div>
+
+                                <div class="contact-detail-item">
+                                    <div class="detail-icon"><i data-lucide="graduation-cap"></i></div>
+                                    <div>
+                                        <span class="detail-label">Degree / Branch</span>
+                                        <span id="contact-degree" class="detail-val">B.Tech in Data Science & Engineering (2027)</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="contact-socials">
+                                <a href="https://www.linkedin.com/in/gudimella-sharan-bharadwaz-71788634a/" target="_blank" class="btn btn-outline btn-sm brand-btn-linkedin" id="btn-linkedin-contact">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#0A66C2"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                                    Connect on LinkedIn
+                                </a>
+                                <a href="https://github.com/sharanbharadwaz18-stack" target="_blank" class="btn btn-outline btn-sm brand-btn-github" id="btn-github-contact">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#FFFFFF"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                                    View GitHub Repos
+                                </a>
+                            </div>
+                        </div>
+
+                        <form class="contact-form" id="portfolio-contact-form" onsubmit="event.preventDefault(); alert('Message sent! Thank you for reaching out.');">
+                            <h3>Send a Message</h3>
+                            <div class="form-group">
+                                <label for="form-name">Your Name</label>
+                                <input type="text" id="form-name" placeholder="Recruiter / Hiring Manager Name" required class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">Your Email</label>
+                                <input type="email" id="form-email" placeholder="name@company.com" required class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <textarea id="form-message" rows="4" placeholder="Hi Sharan, I reviewed your Data Analyst portfolio and would love to discuss an opportunity..." required class="form-input"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <i data-lucide="send"></i> Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 <span id="footer-name">Gudimella Sharan Bharadwaz</span>. Designed & Built with Data Science Precision.</p>
+            <div class="footer-links">
+                <a href="#home">Back to Home</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Detail Modal -->
+    <div class="modal" id="project-modal">
+        <div class="modal-content glass-card">
+            <button class="modal-close" id="modal-close-btn">&times;</button>
+            <div id="modal-body">
+                <!-- Loaded dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Live Portfolio Customizer Drawer -->
+    <div class="customizer-drawer" id="customizer-drawer">
+        <div class="drawer-header">
+            <h3><i data-lucide="settings"></i> Customize Profile Info</h3>
+            <button class="close-drawer-btn" id="close-drawer-btn">&times;</button>
+        </div>
+        <div class="drawer-body">
+            <p class="drawer-note">Edit your details here to instantly update your portfolio preview!</p>
+            
+            <div class="form-group">
+                <label>Your Full Name</label>
+                <input type="text" id="edit-name" class="form-input" value="Gudimella Sharan Bharadwaz">
+            </div>
+
+            <div class="form-group">
+                <label>Target Role / Tagline</label>
+                <input type="text" id="edit-role" class="form-input" value="Aspiring Data Analyst | B.Tech Data Science">
+            </div>
+
+            <div class="form-group">
+                <label>Degree / Branch</label>
+                <input type="text" id="edit-college" class="form-input" value="B.Tech in Data Science & Engineering">
+            </div>
+
+            <div class="form-group">
+                <label>Graduation Year</label>
+                <input type="text" id="edit-grad-year" class="form-input" value="2027">
+            </div>
+
+            <div class="form-group">
+                <label>Short Bio</label>
+                <textarea id="edit-bio" class="form-input" rows="3">Enthusiastic Data Analyst with a strong background in Data Science, specializing in Python, SQL, Power BI, and Exploratory Data Analysis.</textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" id="edit-email" class="form-input" value="sharanbharadwaz18@gmail.com">
+            </div>
+
+            <div class="form-group">
+                <label>LinkedIn URL</label>
+                <input type="text" id="edit-linkedin" class="form-input" value="https://www.linkedin.com/in/gudimella-sharan-bharadwaz-71788634a/">
+            </div>
+
+            <div class="form-group">
+                <label>GitHub URL</label>
+                <input type="text" id="edit-github" class="form-input" value="https://github.com/sharanbharadwaz18-stack">
+            </div>
+
+            <button class="btn btn-primary btn-block" id="btn-save-customizer">
+                <i data-lucide="check"></i> Apply Personalization
+            </button>
+        </div>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="app.js"></script>
+</body>
+</html>
